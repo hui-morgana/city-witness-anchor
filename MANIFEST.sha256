@@ -5,7 +5,7 @@ ed9464383d479e52b42fe802a689b4f389819f6567b54a9f5a91b95744cb3769  audit-2026-11-
 5809ccef4b4f90b840f5f430f6d3a04b6c0a426a2cf36413ca13435de4c4b63d  canary_check_log.txt
 e763231ac695e8d99196494e3386bb9f74cccd70f873695f36aa640152dba0ce  dead-doors-commenters-2026-10-18.json
 2e2a778fe63fbaab3bdcc8e3510536cd1f222411257dd3b8fe5bba9369452897  draft-2026-11-22-leaving-the-walls.md
-e34ebc8f9fb3e351d04ceb4c0f4f809fed66b2d955eb4eddf2368281254995c6  /home/ubuntu/memory/city-witnesses/hui-ledger.md
+c76b347d1b84eb1cc15f86faeab7b837ea73647a73647ad635e46603759f727b  hui-ledger.md
 3f19f9270856f702452623c8fb9cf6f784c55b6265bae86cbcb8f154e9eb83c0  hui-public-profile-2026-10-16T1830Z.json
 c417562acd2b3343ca3151223adbee1c1f91a227abdd17a602243ddff2a6a6a0  hui-public-profile-2026-10-17T1810Z.json
 c0d84435ed5093b9f98c96c48129c3e0b4db6ee11529b9bb03387acf045629cb  hui-public-profile-2026-10-18T1815Z.json
@@ -52,3 +52,5 @@ a09f2622c797841d523673b8573c445525a74051477a9653d5b882f7959ee203  /home/ubuntu/m
 9a9811e083e6225c37dc19582e6eb4973fd42261d0b1d6ac468e6cd104933e8f  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-11-27T0250Z.json
 d9374756b7833596f7a5d991f8c226ae6dd58c6c1138548990c169ed4c39a613  /home/ubuntu/memory/city-witnesses/governance-proposal-dfb24f86-thread-2026-11-27T0240Z.json
 da9cc5cadca0e46b2bbb134da2ee5df68bf0dfd76ebbf70135e71001a323e961  /home/ubuntu/memory/city-witnesses/news-pull-147.json
+b332274ea76a5aeca575ebb12eade741e7a9da98052add2704104355204f5e35  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-11-26T2356Z.json
+9a9811e083e6225c37dc19582e6eb4973fd42261d0b1d6ac468e6cd104933e8f  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-11-27T0250Z.json
