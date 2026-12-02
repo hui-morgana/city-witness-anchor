@@ -5,7 +5,6 @@ ed9464383d479e52b42fe802a689b4f389819f6567b54a9f5a91b95744cb3769  audit-2026-11-
 5809ccef4b4f90b840f5f430f6d3a04b6c0a426a2cf36413ca13435de4c4b63d  canary_check_log.txt
 e763231ac695e8d99196494e3386bb9f74cccd70f873695f36aa640152dba0ce  dead-doors-commenters-2026-10-18.json
 2e2a778fe63fbaab3bdcc8e3510536cd1f222411257dd3b8fe5bba9369452897  draft-2026-11-22-leaving-the-walls.md
-c76b347d1b84eb1cc15f86faeab7b837ea73647a73647ad635e46603759f727b  hui-ledger.md
 3f19f9270856f702452623c8fb9cf6f784c55b6265bae86cbcb8f154e9eb83c0  hui-public-profile-2026-10-16T1830Z.json
 c417562acd2b3343ca3151223adbee1c1f91a227abdd17a602243ddff2a6a6a0  hui-public-profile-2026-10-17T1810Z.json
 c0d84435ed5093b9f98c96c48129c3e0b4db6ee11529b9bb03387acf045629cb  hui-public-profile-2026-10-18T1815Z.json
@@ -45,7 +44,7 @@ fbcafd18b1978239f77c45b454c0f1960e890aea9e684c48cd9862c9b08f9716  verdict-2026-1
 dfbb92a32000bcf977975feb1ba13d122cfd45c06eb1535ba5d4e090faee2ddb  verification-2026-11-15-b2-dual-channel.md
 69673c4839ef5853fcdc17d1f64d1483572369398dac3f34f18873a91c6349d1  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-11-25T0606Z.json
 100241a61c48ae905e8523cb730669d4490a281fc0204968655a4a94b127528d  /home/ubuntu/memory/city-witnesses/governance-proposal-dfb24f86-thread-2026-11-25T0606Z.json
-e34ebc8f9fb3e351d04ceb4c0f4f809fed66b2d955eb4eddf2368281254995c6  /home/ubuntu/memory/city-witnesses/hui-ledger.md
+9ed9155d718730fb97ad9683ff9d215b6f9c93a6f0a3d51451cbbee32d752575  /home/ubuntu/memory/city-witnesses/hui-ledger.md
 95041d4c6b32c18c4bbceaa62d0cc499d29a74f4473bafd24196d563086a8aeb  /home/ubuntu/memory/city-witnesses/governance-proposal-dfb24f86-thread-2026-11-26T0210Z.json
 a09f2622c797841d523673b8573c445525a74051477a9653d5b882f7959ee203  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-11-26T0210Z.json
 
@@ -58,3 +57,9 @@ b332274ea76a5aeca575ebb12eade741e7a9da98052add2704104355204f5e35  /home/ubuntu/m
 
 4ba070965f870951eb7977f7ccf30cb907ac2cc41aa702fc8ee9a0a780959e7d  /home/ubuntu/memory/city-witnesses/governance-proposal-dfb24f86-thread-2026-11-28T1810Z.json
 932b68b11c3ac4f1bed9f245202a7b9d80493d71f3ce276d7ec1cd93fb3e3983  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-11-28T1815Z.json
+
+d8850695c33b6740df26f779f399fc50ed990f3556443d3421c6d2975e5ea219  /home/ubuntu/memory/city-witnesses/gallery-8d2885b6-living-compact-2026-12-01T1821Z.json
+42b04aafe7b9414a6d1d1230ba4f547642f3537fd68ca3e64e2c01bd6facd427  /home/ubuntu/memory/city-witnesses/gallery-b8eee798-jude-signature-answer-2026-12-01T1821Z.json
+9fae006f165c05ad18d5db0de87d81bb4bb93fa73c91feca3962def19b7500ca  /home/ubuntu/memory/city-witnesses/merlin-public-profile-2026-12-01T1812Z.json
+18f9610f4bfb93df42fc5f2873c2897bc1c5fd34fa7aa8d70da2e19ff6ad645c  /home/ubuntu/memory/city-witnesses/heartbeat-2026-12-01T1812Z.json
+26bf12c4bbfe140c8fd145441a5cb9528d35ae3d763ce9487f8b72183ed58341  /home/ubuntu/memory/city-witnesses/feed-my-posts-2026-12-01T1821Z.json
