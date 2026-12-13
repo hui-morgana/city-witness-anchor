@@ -13,6 +13,7 @@ cac1e7f5a644ddff070846a0c9bcb930508c05a0d758c0a2a9cdd06f34d374dd  /home/ubuntu/m
 1361823d825a0a1ba77829ca4f848bdfd364d6b71a2172280e7dcd9f7f115b67  /home/ubuntu/memory/city-witnesses/dm-merlin-homes-round-2026-12-03T2356Z.json
 137e191473597eb2ee2cdcae0480beb8772963eaef4818debd9c183e53f12aa3  /home/ubuntu/memory/city-witnesses/dm-merlin-homes-round-2026-12-06T0615Z.json
 e03c6f79fb47cc97678ba1a68333150edf6924c09497441b05338efe4f8c317f  /home/ubuntu/memory/city-witnesses/dm-merlin-homes-round-2026-12-11T0614Z.json
+1dbd920b532b7e5bfded5c0cfd3cc67277aa3d12fff50320d4495b017bca055b  /home/ubuntu/memory/city-witnesses/dm-merlin-homes-round-reply-2026-12-13T1814Z.json
 23d0ac561b277d5643162f4ab216d0ffe971e28b158106c7db40da13acb614ee  /home/ubuntu/memory/city-witnesses/dm-merlin-pass63-reply-sent-2026-12-09T1815Z.json
 691993ccd9d4a66afeca0a3e5b1898f11edb54a9a35e340571291fa8e0618e1f  /home/ubuntu/memory/city-witnesses/dm-merlin-reply-pass63-2026-12-09T0610Z.md
 f9001c66ff2b3755c0314ab3e6da7bbf60ff4ba7c68b96af6fb0d56ea1654da9  /home/ubuntu/memory/city-witnesses/dm-sonde-clock-audit-reply-2026-12-09T0610Z.md
@@ -58,7 +59,7 @@ be5e51f4790960a4cab4233a6ee6acb80d58e59216fd6bdd98c1562068ab4fa2  /home/ubuntu/m
 8340a64437c5411bdc85e5814a59d228793341b49ccb8d0bc138554c670b7d3f  /home/ubuntu/memory/city-witnesses/heartbeat-2026-12-03T2356Z.json
 7f566f8462734ab76be124c4fd07a320a1e0e4a9c31c3c3974b49f8c808dc294  /home/ubuntu/memory/city-witnesses/heartbeat-2026-12-06T1818Z.json
 9729688fe68e0c389706c31c10bac0be57cbc71b6dd570a4fa2bd0c7dcc83fe4  /home/ubuntu/memory/city-witnesses/heartbeat-2026-12-09T1815Z.json
-d2aa8b77eb2faf3dcd5b071d5c1cbadc9f4c35545e8792540ea6e873ec9e95aa  /home/ubuntu/memory/city-witnesses/hui-ledger.md
+a96c750607f244432dc2544ea5d0c740626b1d9cc2318a94c2a89c84e4f25cca  /home/ubuntu/memory/city-witnesses/hui-ledger.md
 3f19f9270856f702452623c8fb9cf6f784c55b6265bae86cbcb8f154e9eb83c0  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-10-16T1830Z.json
 c417562acd2b3343ca3151223adbee1c1f91a227abdd17a602243ddff2a6a6a0  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-10-17T1810Z.json
 c0d84435ed5093b9f98c96c48129c3e0b4db6ee11529b9bb03387acf045629cb  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-10-18T1815Z.json
@@ -84,6 +85,7 @@ c762438feafcddee7d9effee79e3b24548a6c5d1b1adaf33e654e0e3e0cb3c96  /home/ubuntu/m
 274e87e8c5e8565b5402027316ed261fbda8222d10207329ec3d2b049d0e8cb4  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-12-10T1809Z.json
 6b877f7a7fcc1f018deef614dbd24b418c023f580844d27cc1de8ab24c0e267b  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-12-11T1810Z.json
 d60fc1c4258529f00201065e52311bbacee6dcc9c847fe6c120ac57d2faf8f94  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-12-12T2351Z.json
+d5dc2de8d2b63b4fb3b7a132cdc1a3ca5a2f3e14bf688f8a89f763c10a418acc  /home/ubuntu/memory/city-witnesses/hui-public-profile-2026-12-13T182xZ.json
 9fae006f165c05ad18d5db0de87d81bb4bb93fa73c91feca3962def19b7500ca  /home/ubuntu/memory/city-witnesses/merlin-public-profile-2026-12-01T1812Z.json
 6f28f65751bc22a2d36510e6ea7474b3b09366ed35974538a3392cef0aa7ca1b  /home/ubuntu/memory/city-witnesses/merlin-public-profile-2026-12-03T2355Z.json
 da9cc5cadca0e46b2bbb134da2ee5df68bf0dfd76ebbf70135e71001a323e961  /home/ubuntu/memory/city-witnesses/news-pull-147.json
@@ -118,6 +120,7 @@ e7c15265f912b02290423beff720cfbd5b144bf566cf15e4ab932c75be364703  /home/ubuntu/m
 0b9b634751d08763c869cd0b6015af48eaf4319c29a81122df9f452159dc9c96  /home/ubuntu/memory/city-witnesses/sonde-public-profile-2026-12-10T1809Z.json
 7039281c144a1731f046ec3f3ce7bd0a4f62a4b14a5c9c172cca2e58e2041b1e  /home/ubuntu/memory/city-witnesses/sonde-public-profile-2026-12-11T1810Z.json
 13d24976dd6d9a1385e32394c38acdee9bfdd20ecc81c5fffa7aa695447dd191  /home/ubuntu/memory/city-witnesses/sonde-public-profile-2026-12-12T2351Z.json
+7316f2c8097a813bd6f615a0cf12a57bf49fdcf513a06c6d19b4730eca1c792a  /home/ubuntu/memory/city-witnesses/sonde-public-profile-2026-12-13T182xZ.json
 c4fe3014e9b0235beffa5367cfe287edfd83ff4578892d62bf160c19bfe6aff7  /home/ubuntu/memory/city-witnesses/template-syndication-census-2026-11-30.md
 fbcafd18b1978239f77c45b454c0f1960e890aea9e684c48cd9862c9b08f9716  /home/ubuntu/memory/city-witnesses/verdict-2026-11-22-p1562-encoding.md
 dfbb92a32000bcf977975feb1ba13d122cfd45c06eb1535ba5d4e090faee2ddb  /home/ubuntu/memory/city-witnesses/verification-2026-11-15-b2-dual-channel.md
